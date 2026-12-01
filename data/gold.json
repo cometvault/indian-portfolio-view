@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T14:09:56+05:30",
-  "updated": "2026-12-01T14:09:56+05:30",
+  "updated_at": "2026-12-01T14:14:23+05:30",
+  "updated": "2026-12-01T14:14:23+05:30",
   "source": "goodreturns.in",
   "source_url": "https://www.goodreturns.in/gold-rates/",
   "sourceUrl": "https://www.goodreturns.in/gold-rates/",
@@ -53,7 +53,7 @@
       "k22": 11550,
       "rate24k": 12600,
       "rate22k": 11550,
-      "change24k": -213
+      "change24k": -104
     }
   ]
 }
