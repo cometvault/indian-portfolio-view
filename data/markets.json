@@ -1,17 +1,1 @@
-{
-  "updated_at": "2026-12-02T06:10:00+05:30",
-  "source": "Yahoo Finance",
-  "source_url": "https://finance.yahoo.com/quote/%5ENSEI",
-  "nifty50": {
-    "price": 25893.25,
-    "change": -257.3,
-    "change_pct": -0.98,
-    "name": "NIFTY 50"
-  },
-  "bank_nifty": {
-    "price": 64168.05,
-    "change": -619.1,
-    "change_pct": -0.96,
-    "name": "BANK NIFTY"
-  }
-}
+PLACEHOLDER
