@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-05T06:43:42+05:30",
-  "updated": "2026-12-05T06:43:42+05:30",
+  "updated_at": "2026-12-05T14:14:31+05:30",
+  "updated": "2026-12-05T14:14:31+05:30",
   "source": "goodreturns.in",
   "source_url": "https://www.goodreturns.in/gold-rates/",
   "sourceUrl": "https://www.goodreturns.in/gold-rates/",
-  "note": "Rates per gram. Metal rate only — no making charges.",
+  "note": "Rates per gram. Metal rate only \u2014 no making charges.",
   "unit": "per_gram",
   "cities": [
     {
       "city": "Mumbai",
-      "k24": 12714,
-      "k22": 11654,
-      "rate24k": 12714,
-      "rate22k": 11654,
-      "change24k": -1
+      "k24": 13200,
+      "k22": 12100,
+      "change24k": 485,
+      "rate24k": 13200,
+      "rate22k": 12100
     },
     {
       "city": "Delhi",
-      "k24": 12729,
-      "k22": 11669,
-      "rate24k": 12729,
-      "rate22k": 11669,
-      "change24k": -1
+      "k24": 13215,
+      "k22": 12115,
+      "change24k": 485,
+      "rate24k": 13215,
+      "rate22k": 12115
     },
     {
       "city": "Bengaluru",
-      "k24": 12714,
-      "k22": 11654,
-      "rate24k": 12714,
-      "rate22k": 11654,
-      "change24k": -1
+      "k24": 13200,
+      "k22": 12100,
+      "change24k": 485,
+      "rate24k": 13200,
+      "rate22k": 12100
     },
     {
       "city": "Kolkata",
-      "k24": 12714,
-      "k22": 11654,
-      "rate24k": 12714,
-      "rate22k": 11654,
-      "change24k": -1
+      "k24": 13200,
+      "k22": 12100,
+      "change24k": 485,
+      "rate24k": 13200,
+      "rate22k": 12100
     },
     {
       "city": "Hyderabad",
-      "k24": 12714,
-      "k22": 11654,
-      "rate24k": 12714,
-      "rate22k": 11654,
-      "change24k": -1
+      "k24": 13200,
+      "k22": 12100,
+      "change24k": 485,
+      "rate24k": 13200,
+      "rate22k": 12100
     },
     {
       "city": "Chennai",
-      "k24": 12714,
-      "k22": 11654,
-      "rate24k": 12714,
-      "rate22k": 11654,
-      "change24k": -1
+      "k24": 13200,
+      "k22": 12100,
+      "change24k": 485,
+      "rate24k": 13200,
+      "rate22k": 12100
     }
   ]
 }
