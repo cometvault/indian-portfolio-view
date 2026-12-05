@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-12-05T14:14:31+05:30",
-  "updated": "2026-12-05T14:14:31+05:30",
+  "updated_at": "2026-12-06T00:56:14+05:30",
+  "updated": "2026-12-06T00:56:14+05:30",
   "source": "goodreturns.in",
   "source_url": "https://www.goodreturns.in/gold-rates/",
   "sourceUrl": "https://www.goodreturns.in/gold-rates/",
-  "note": "Rates per gram. Metal rate only \u2014 no making charges.",
+  "note": "Rates per gram. Metal rate only — no making charges.",
   "unit": "per_gram",
   "cities": [
     {
       "city": "Mumbai",
       "k24": 13200,
       "k22": 12100,
-      "change24k": 485,
       "rate24k": 13200,
-      "rate22k": 12100
+      "rate22k": 12100,
+      "change24k": 485
     },
     {
       "city": "Delhi",
       "k24": 13215,
       "k22": 12115,
-      "change24k": 485,
       "rate24k": 13215,
-      "rate22k": 12115
+      "rate22k": 12115,
+      "change24k": 485
     },
     {
       "city": "Bengaluru",
       "k24": 13200,
       "k22": 12100,
-      "change24k": 485,
       "rate24k": 13200,
-      "rate22k": 12100
+      "rate22k": 12100,
+      "change24k": 485
     },
     {
       "city": "Kolkata",
       "k24": 13200,
       "k22": 12100,
-      "change24k": 485,
       "rate24k": 13200,
-      "rate22k": 12100
+      "rate22k": 12100,
+      "change24k": 485
     },
     {
       "city": "Hyderabad",
       "k24": 13200,
       "k22": 12100,
-      "change24k": 485,
       "rate24k": 13200,
-      "rate22k": 12100
+      "rate22k": 12100,
+      "change24k": 485
     },
     {
       "city": "Chennai",
       "k24": 13200,
       "k22": 12100,
-      "change24k": 485,
       "rate24k": 13200,
-      "rate22k": 12100
+      "rate22k": 12100,
+      "change24k": 485
     }
   ]
 }
