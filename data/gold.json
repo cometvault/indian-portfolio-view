@@ -1,1 +1,59 @@
-PLACEHOLDER_GOLD
+{
+  "updated_at": "2026-12-10T14:14:00+05:30",
+  "updated": "2026-12-10T14:14:00+05:30",
+  "source": "goodreturns.in",
+  "source_url": "https://www.goodreturns.in/gold-rates/",
+  "sourceUrl": "https://www.goodreturns.in/gold-rates/",
+  "note": "Rates per gram from Gram=1 row. Metal rate only — no making charges.",
+  "unit": "per_gram",
+  "cities": [
+    {
+      "city": "Mumbai",
+      "k24": 13101,
+      "k22": 12009,
+      "rate24k": 13101,
+      "rate22k": 12009,
+      "change24k": -1
+    },
+    {
+      "city": "Delhi",
+      "k24": 13116,
+      "k22": 12024,
+      "rate24k": 13116,
+      "rate22k": 12024,
+      "change24k": -1
+    },
+    {
+      "city": "Bengaluru",
+      "k24": 13118,
+      "k22": 12025,
+      "rate24k": 13118,
+      "rate22k": 12025,
+      "change24k": 16
+    },
+    {
+      "city": "Kolkata",
+      "k24": 13118,
+      "k22": 12025,
+      "rate24k": 13118,
+      "rate22k": 12025,
+      "change24k": 16
+    },
+    {
+      "city": "Hyderabad",
+      "k24": 13101,
+      "k22": 12009,
+      "rate24k": 13101,
+      "rate22k": 12009,
+      "change24k": -1
+    },
+    {
+      "city": "Chennai",
+      "k24": 13118,
+      "k22": 12025,
+      "rate24k": 13118,
+      "rate22k": 12025,
+      "change24k": 16
+    }
+  ]
+}
