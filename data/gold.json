@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T14:15:00+05:30",
-  "updated": "2026-12-11T14:15:00+05:30",
+  "updated_at": "2026-12-11T14:51:29+05:30",
+  "updated": "2026-12-11T14:51:29+05:30",
   "source": "goodreturns.in",
   "source_url": "https://www.goodreturns.in/gold-rates/",
   "sourceUrl": "https://www.goodreturns.in/gold-rates/",
-  "note": "Rates per gram from Gram=1 row. Metal rate only — no making charges.",
+  "note": "Rates per gram. Metal rate only — no making charges.",
   "unit": "per_gram",
   "cities": [
     {
@@ -21,7 +21,7 @@
       "k22": 11675,
       "rate24k": 12735,
       "rate22k": 11675,
-      "change24k": -398
+      "change24k": -388
     },
     {
       "city": "Bengaluru",
