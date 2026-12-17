@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T01:52:21+05:30",
-  "updated": "2026-12-17T01:52:21+05:30",
+  "updated_at": "2026-12-17T06:00:01+05:30",
+  "updated": "2026-12-17T06:00:01+05:30",
   "source": "goodreturns.in",
   "source_url": "https://www.goodreturns.in/gold-rates/",
   "sourceUrl": "https://www.goodreturns.in/gold-rates/",
@@ -9,51 +9,51 @@
   "cities": [
     {
       "city": "Mumbai",
-      "k24": 12775,
-      "k22": 11710,
-      "rate24k": 12775,
-      "rate22k": 11710,
-      "change24k": -16
+      "k24": 12774,
+      "k22": 11709,
+      "rate24k": 12774,
+      "rate22k": 11709,
+      "change24k": -1
     },
     {
       "city": "Delhi",
-      "k24": 12790,
-      "k22": 11725,
-      "rate24k": 12790,
-      "rate22k": 11725,
-      "change24k": -16
+      "k24": 12789,
+      "k22": 11724,
+      "rate24k": 12789,
+      "rate22k": 11724,
+      "change24k": -1
     },
     {
       "city": "Bengaluru",
-      "k24": 12775,
-      "k22": 11710,
-      "rate24k": 12775,
-      "rate22k": 11710,
-      "change24k": -16
+      "k24": 12774,
+      "k22": 11709,
+      "rate24k": 12774,
+      "rate22k": 11709,
+      "change24k": -1
     },
     {
       "city": "Kolkata",
-      "k24": 12775,
-      "k22": 11710,
-      "rate24k": 12775,
-      "rate22k": 11710,
-      "change24k": -16
+      "k24": 12774,
+      "k22": 11709,
+      "rate24k": 12774,
+      "rate22k": 11709,
+      "change24k": -1
     },
     {
       "city": "Hyderabad",
-      "k24": 12775,
-      "k22": 11710,
-      "rate24k": 12775,
-      "rate22k": 11710,
-      "change24k": -16
+      "k24": 12774,
+      "k22": 11709,
+      "rate24k": 12774,
+      "rate22k": 11709,
+      "change24k": -1
     },
     {
       "city": "Chennai",
-      "k24": 12775,
-      "k22": 11710,
-      "rate24k": 12775,
-      "rate22k": 11710,
-      "change24k": -16
+      "k24": 12774,
+      "k22": 11709,
+      "rate24k": 12774,
+      "rate22k": 11709,
+      "change24k": -1
     }
   ]
 }
