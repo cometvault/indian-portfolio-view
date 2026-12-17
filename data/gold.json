@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T14:15:00+05:30",
-  "updated": "2026-12-17T14:15:00+05:30",
+  "updated_at": "2026-12-17T22:46:04+05:30",
+  "updated": "2026-12-17T22:46:04+05:30",
   "source": "goodreturns.in",
   "source_url": "https://www.goodreturns.in/gold-rates/",
   "sourceUrl": "https://www.goodreturns.in/gold-rates/",
-  "note": "Rates per gram. Metal rate only — no making charges. Scraped from Gram=1 row and major cities table.",
+  "note": "Rates per gram. Metal rate only — no making charges.",
   "unit": "per_gram",
   "cities": [
     {
