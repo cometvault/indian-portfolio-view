@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en-IN"><head>
-<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gold & ETF — Easy Nivesh</title>
-<meta name="description" content="Today's gold rates by city. Educational only.">
+<meta name="description" content="Today's gold rates by city for India. Educational only.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css?v=30">
@@ -19,13 +20,12 @@
   <div class="status" id="st" role="status"></div>
 </div>
 <div class="ctl">
-  <label class="f" for="city">City</label>
   <select id="city" aria-label="City"></select>
-  <div class="seg" id="karat" role="group">
+  <div class="seg" id="karat" role="group" aria-label="Karat">
     <button type="button" class="on" data-v="24">24K</button>
     <button type="button" data-v="22">22K</button>
   </div>
-  <div class="seg" id="unit" role="group">
+  <div class="seg" id="unit" role="group" aria-label="Unit">
     <button type="button" class="on" data-v="10">Per 10g</button>
     <button type="button" data-v="1">Per gram</button>
   </div>
@@ -37,7 +37,15 @@
 </div>
 <section class="sec">
   <h2>Gold in a portfolio</h2>
-  <p>Many sample mixes keep a small gold share for diversification. Physical gold, jewellery and ETFs behave differently on costs and liquidity.</p>
+  <p>Many sample mixes keep a small gold share for diversification. Physical gold, jewellery and ETFs differ on costs and liquidity.</p>
+</section>
+<section class="sec">
+  <h2>Questions</h2>
+  <div class="panel stack">
+    <details><summary>Is jewellery the same as investment gold?</summary><p>Jewellery includes making charges and often lower purity. Investment gold is usually about purity and resale, not design.</p></details>
+    <details><summary>What about gold ETFs?</summary><p>ETFs track gold prices and trade on the exchange. Costs and tracking differ from physical bars or coins.</p></details>
+    <details><summary>How often do rates change?</summary><p>Rates move with global prices and local demand. We refresh from public sources on a schedule; always check the timestamp.</p></details>
+  </div>
 </section>
 <p class="note" style="margin-top:28px">Educational only. Not advice. Not SEBI-registered.</p>
 </main>
@@ -48,21 +56,19 @@ let G = null, karat = "24", unit = 10;
 async function load() {
   G = await getGold();
   if (typeof setStatus === "function") setStatus($("#st"), G, load);
-  const cities = (G.j && G.j.cities) || [];
+  const cities = (G && G.j && G.j.cities) || [];
   const sel = $("#city");
-  sel.innerHTML = cities.map((c, i) => `<option value="${i}">${esc(c.city)}</option>`).join("");
+  if (sel) sel.innerHTML = cities.map((c, i) => `<option value="${i}">${esc(c.city)}</option>`).join("");
   render();
 }
 function render() {
-  if (!G || !G.j || !G.j.cities) return;
+  if (!G || !G.j || !G.j.cities || !G.j.cities.length) return;
   const c = G.j.cities[+$("#city").value] || G.j.cities[0];
-  if (!c) return;
-  const perG = karat === "24" ? (c.k24 || 0) : (c.k22 || 0);
-  const val = perG * unit;
-  $("#rate").textContent = inr(val);
+  const perG = karat === "24" ? (+c.k24 || 0) : (+c.k22 || 0);
+  $("#rate").textContent = inr(perG * unit);
   $("#label").textContent = (karat === "24" ? "24K" : "22K") + " · " + (unit === 10 ? "per 10g" : "per gram") + " · " + (c.city || "");
 }
-$("#city").addEventListener("change", render);
+if ($("#city")) $("#city").addEventListener("change", render);
 $$("#karat button").forEach(b => b.onclick = () => {
   $$("#karat button").forEach(x => x.classList.remove("on"));
   b.classList.add("on"); karat = b.dataset.v; render();
