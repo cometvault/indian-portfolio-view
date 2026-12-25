@@ -3,7 +3,7 @@
 @import url('styles-ui.css?v=20');
 @import url('styles-inputs.css?v=19');
 @import url('styles-kv.css?v=19');
-@import url('styles-polish.css?v=1');
+@import url('styles-polish.css?v=2');
 
 :root {
   color-scheme: dark;
@@ -83,7 +83,6 @@ a:hover { text-decoration: underline; }
   font-family: Sora, sans-serif; font-weight: 700; font-size: 15px; color: var(--tx);
 }
 .logo-txt span { color: var(--c2); }
-.logo-txt span::before { content: " "; }
 
 .nav {
   display: flex; align-items: center; gap: 2px; margin-left: auto; flex-wrap: wrap;
@@ -137,20 +136,16 @@ body.nav-open .mkt-ribbon { visibility: hidden; }
 .mkt-item .up { color: var(--gain); }
 .mkt-item .dn { color: var(--loss); }
 
-.status {
-  font-size: 13px; color: var(--mu); margin: 10px 0 4px;
-}
+.status { font-size: 13px; color: var(--mu); margin: 10px 0 4px; }
 .status.warn { color: var(--warn); }
 .status a { color: var(--c2); }
 .status button {
   margin-left: 8px; background: var(--s2); border: 1px solid var(--line);
   color: var(--tx); border-radius: 8px; padding: 4px 10px; cursor: pointer; font-size: 12px;
 }
-
 .note { font-size: 13px; color: var(--dim); }
 .crumb { font-size: 13px; color: var(--dim); margin: 18px 0 8px; }
 .crumb a { color: var(--mu); }
-
 .ctl {
   display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
   margin: 16px 0 12px;
@@ -170,7 +165,6 @@ body.nav-open .mkt-ribbon { visibility: hidden; }
 }
 .chip.on { background: rgba(61, 245, 160, .12); color: var(--c2); border-color: rgba(61, 245, 160, .25); }
 .chip i { font-style: normal; opacity: .75; margin-left: 4px; }
-
 input[type="search"], select {
   background: var(--s2); border: 1px solid var(--line); color: var(--tx);
   padding: 8px 12px; border-radius: 10px; font-size: 13px;
@@ -180,10 +174,8 @@ input[type="search"], select {
   color: var(--mu); padding: 12px 14px; border-radius: 12px; font-size: 13.5px; margin: 10px 0;
 }
 .banner b { color: var(--warn); }
-
 .two { display: grid; grid-template-columns: 1.2fr .8fr; gap: 16px; }
 @media (max-width: 820px) { .two { grid-template-columns: 1fr; } }
-
 .next {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 16px; margin: 40px 0 20px; padding: 24px; border-radius: 18px;
