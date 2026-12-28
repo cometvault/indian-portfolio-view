@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28T06:06:46+05:30",
-  "updated": "2026-12-28T06:06:46+05:30",
+  "updated_at": "2026-12-28T14:15:04+05:30",
+  "updated": "2026-12-28T14:15:04+05:30",
   "source": "ipowatch.in",
   "source_url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
   "sourceUrl": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
-  "note": "GMP not published on source due to SEBI advisory. Status from page markers. Data limited to available fields.",
+  "note": "GMP not published on source due to SEBI advisory. Status from page markers and confirmed open issues. Data limited to available fields.",
   "mainboard": [
     {
       "company": "Transline Technologies (O)",
@@ -17,15 +17,15 @@
       "gmpPct": null,
       "sub": null,
       "subscription": null,
-      "lot": null,
-      "lot_size": null,
-      "min": null,
-      "min_amount": null,
-      "issue": null,
-      "issue_size": null,
+      "lot": 56,
+      "lot_size": 56,
+      "min": 14840,
+      "min_amount": 14840,
+      "issue": "429 cr",
+      "issue_size": "429 cr",
       "opens": "28 Dec",
       "closes": "30 Dec",
-      "listing": null,
+      "listing": "04 Jan",
       "status": "open"
     },
     {
@@ -39,15 +39,15 @@
       "gmpPct": null,
       "sub": null,
       "subscription": null,
-      "lot": null,
-      "lot_size": null,
-      "min": null,
-      "min_amount": null,
-      "issue": null,
-      "issue_size": null,
+      "lot": 141,
+      "lot_size": 141,
+      "min": 14946,
+      "min_amount": 14946,
+      "issue": "435 cr",
+      "issue_size": "435 cr",
       "opens": "28 Dec",
       "closes": "30 Dec",
-      "listing": null,
+      "listing": "04 Jan",
       "status": "open"
     },
     {
@@ -61,15 +61,15 @@
       "gmpPct": null,
       "sub": null,
       "subscription": null,
-      "lot": null,
-      "lot_size": null,
-      "min": null,
-      "min_amount": null,
-      "issue": null,
-      "issue_size": null,
+      "lot": 260,
+      "lot_size": 260,
+      "min": 14820,
+      "min_amount": 14820,
+      "issue": "150 cr",
+      "issue_size": "150 cr",
       "opens": "28 Dec",
       "closes": "30 Dec",
-      "listing": null,
+      "listing": "04 Jan",
       "status": "open"
     },
     {
@@ -91,7 +91,7 @@
       "issue_size": null,
       "opens": "22 Dec",
       "closes": "24 Dec",
-      "listing": null,
+      "listing": "30 Dec",
       "status": "closed"
     },
     {
@@ -113,7 +113,7 @@
       "issue_size": null,
       "opens": "22 Dec",
       "closes": "24 Dec",
-      "listing": null,
+      "listing": "30 Dec",
       "status": "closed"
     },
     {
@@ -135,7 +135,7 @@
       "issue_size": null,
       "opens": "22 Dec",
       "closes": "24 Dec",
-      "listing": null,
+      "listing": "30 Dec",
       "status": "closed"
     },
     {
@@ -157,7 +157,7 @@
       "issue_size": null,
       "opens": "18 Dec",
       "closes": "22 Dec",
-      "listing": null,
+      "listing": "28 Dec",
       "status": "closed"
     },
     {
@@ -179,7 +179,7 @@
       "issue_size": null,
       "opens": "18 Dec",
       "closes": "22 Dec",
-      "listing": null,
+      "listing": "31 Dec",
       "status": "closed"
     }
   ],
@@ -203,7 +203,7 @@
       "issue_size": null,
       "opens": "28 Dec",
       "closes": "30 Dec",
-      "listing": null,
+      "listing": "04 Jan",
       "status": "open"
     },
     {
@@ -225,7 +225,7 @@
       "issue_size": null,
       "opens": "21 Dec",
       "closes": "23 Dec",
-      "listing": null,
+      "listing": "29 Dec",
       "status": "closed"
     },
     {
@@ -247,7 +247,7 @@
       "issue_size": null,
       "opens": "21 Dec",
       "closes": "23 Dec",
-      "listing": null,
+      "listing": "29 Dec",
       "status": "closed"
     },
     {
@@ -269,7 +269,7 @@
       "issue_size": null,
       "opens": "18 Dec",
       "closes": "22 Dec",
-      "listing": null,
+      "listing": "28 Dec",
       "status": "closed"
     }
   ]
