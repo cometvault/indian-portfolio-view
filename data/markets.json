@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T06:03:00+05:30",
+  "updated_at": "2026-12-30T14:13:00+05:30",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ENSEI",
   "nifty50": {
-    "price": 25274.85,
-    "change": -115.8,
-    "change_pct": -0.46,
+    "price": 25091.05,
+    "change": -183.8,
+    "change_pct": -0.73,
     "name": "NIFTY 50"
   },
   "bank_nifty": {
-    "price": 62849.75,
-    "change": -542.0,
-    "change_pct": -0.86,
+    "price": 62535.95,
+    "change": -313.8,
+    "change_pct": -0.50,
     "name": "BANK NIFTY"
   }
 }
